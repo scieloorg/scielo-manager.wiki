@@ -12,5 +12,7 @@ http://pypi.python.org/pypi/setuptools
 
 1. Install virtual-env
 
-'''#> easy_install virtual-env'''
+```
+#> easy_install virtual-env
+```
 
