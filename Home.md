@@ -1,4 +1,4 @@
-= SciELO Manager
+# SciELO Manager
 
 == About
 
