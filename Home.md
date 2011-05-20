@@ -6,11 +6,11 @@
 
 ### Linux SO
 
-1. Download and Install SetupTools
+* Download and Install SetupTools
 
  http://pypi.python.org/pypi/setuptools
 
-1. Install virtual-env
+* Install virtual-env
 
 ```
 #> easy_install virtual-env
