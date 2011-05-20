@@ -1,10 +1,10 @@
-= SciELO Manager =
+= SciELO Manager
 
-== About ==
+== About
 
-== Install ==
+== Install
 
-=== Linux SO ===
+=== Linux SO
 
 # Download and Install SetupTools
 http://pypi.python.org/pypi/setuptools
