@@ -1,15 +1,14 @@
 # SciELO Manager
 
-== About
+## About
 
-== Install
+## Install
 
-=== Linux SO
+### Linux SO
 
-# Download and Install SetupTools
+1. Download and Install SetupTools
 http://pypi.python.org/pypi/setuptools
 
-# Install virtual-env
-
+1. Install virtual-env
  #> easy_install virtual-env
 
