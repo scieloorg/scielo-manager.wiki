@@ -31,5 +31,14 @@
 (scielomanager-env) #>
 ```
 
+* Installing Django in the Virtual Environment
 
+```
+(scielomanager-env) #> easy-install django
+```
 
+* Installing MySQL Library in the Virtual Environment
+
+```
+(scielomanager-env) #> easy-install mysql-python
+```
