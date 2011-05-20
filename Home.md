@@ -8,7 +8,7 @@
 
 1. Download and Install SetupTools
 
-http://pypi.python.org/pypi/setuptools
+ http://pypi.python.org/pypi/setuptools
 
 1. Install virtual-env
 
