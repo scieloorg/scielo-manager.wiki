@@ -62,7 +62,7 @@
       <td></td>
       <td></td>
       <td>code</td>
-      <td>title.print_issn <br/>eletronic_issn</td>
+      <td>title.print_issn <br/>title.eletronic_issn</td>
       <td></td>
       <td>tipo de ISSN</td>
    </tr>
