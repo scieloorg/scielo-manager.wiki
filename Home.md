@@ -9,5 +9,4 @@ This development must be compatible with googleApps.
 ## Documentation
 
 * [[How to Install|howtoinstall_en]]
-* [[Specifications_en|Specifications]]
-*
+* [[Specifications|Specifications_en]]
