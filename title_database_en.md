@@ -44,7 +44,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.national_code</td>
       <td></td>
       <td>código nacional</td>
    </tr>
@@ -62,7 +62,9 @@
       <td></td>
       <td></td>
       <td>code</td>
-      <td>title.print_issn <br/>title.eletronic_issn</td>
+      <td>title.print_issn <br/>
+          title.eletronic_issn
+      </td>
       <td></td>
       <td>tipo de ISSN</td>
    </tr>
@@ -71,7 +73,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.secs_code</td>
       <td></td>
       <td>identificador SECS</td>
    </tr>
@@ -80,7 +82,7 @@
       <td></td>
       <td></td>
       <td>code</td>
-      <td></td>
+      <td>title.pub_status</td>
       <td></td>
       <td>status da publicação</td>
    </tr>
@@ -107,7 +109,14 @@
       <td>X</td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>publisher.address <br/>
+          publisher.address_number <br/>
+          publisher.address_complement <br/>
+          publisher.zip <br/>
+          publisher.phone <br/>
+          publisher.fax <br/>
+          publihser.cel 
+      </td>
       <td></td>
       <td>endereço do editor</td>
    </tr>
@@ -116,7 +125,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>publisher.mail</td>
       <td></td>
       <td>e-mail do editor</td>
    </tr>
@@ -143,7 +152,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.acronym</td>
       <td></td>
       <td>identificador da publicação - acrônimo</td>
    </tr>
@@ -161,7 +170,7 @@
       <td></td>
       <td></td>
       <td>code</td>
-      <td></td>
+      <td>title.ctrl_vocabulary</td>
       <td></td>
       <td>descritor normalizado</td>
    </tr>
@@ -170,7 +179,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.title</td>
       <td></td>
       <td>título da publicação</td>
    </tr>
@@ -188,7 +197,7 @@
       <td></td>
       <td></td>
       <td>code</td>
-      <td></td>
+      <td>title.standard</td>
       <td></td>
       <td>norma utilizada</td>
    </tr>
@@ -206,7 +215,9 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>publisher.sponsor <br/>
+          title.publisher
+      </td>
       <td></td>
       <td>financiador do título (sponsor)</td>
    </tr>
@@ -215,7 +226,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.abbreviated_title</td>
       <td></td>
       <td>título curto</td>
    </tr>
@@ -224,7 +235,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.iso_title</td>
       <td></td>
       <td>título curto (LILACS)</td>
    </tr>
@@ -251,7 +262,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.init_year</td>
       <td></td>
       <td>data de início</td>
    </tr>
@@ -260,7 +271,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.init_vol</td>
       <td></td>
       <td>volume inicial</td>
    </tr>
@@ -269,7 +280,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.init_num</td>
       <td></td>
       <td>fascículo inicial</td>
    </tr>
@@ -278,7 +289,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>publisher.country</td>
       <td></td>
       <td>páis do publicador</td>
    </tr>
@@ -287,7 +298,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>publisher.state</td>
       <td></td>
       <td>UF do publicador</td>
    </tr>
@@ -296,7 +307,7 @@
       <td></td>
       <td></td>
       <td>code</td>
-      <td></td>
+      <td>title.pub_level</td>
       <td></td>
       <td>nível de publicação</td>
    </tr>
@@ -305,7 +316,7 @@
       <td></td>
       <td></td>
       <td>code</td>
-      <td></td>
+      <td>title.alphabet</td>
       <td></td>
       <td>alfabeto do título</td>
    </tr>
@@ -314,7 +325,7 @@
       <td>X</td>
       <td></td>
       <td>code</td>
-      <td></td>
+      <td>title.literature_type</td>
       <td></td>
       <td>idioma do texto</td>
    </tr>
@@ -323,7 +334,7 @@
       <td>X</td>
       <td></td>
       <td>code</td>
-      <td></td>
+      <td>title.abst_language</td>
       <td></td>
       <td>idioma do resumo</td>
    </tr>
@@ -332,7 +343,7 @@
       <td></td>
       <td></td>
       <td>code</td>
-      <td></td>
+      <td>title.frequency</td>
       <td></td>
       <td>frequência</td>
    </tr>
@@ -341,7 +352,9 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.print_issn<br/>
+          title.electronic_issn
+      </td>
       <td></td>
       <td>ISSN</td>
    </tr>
@@ -350,7 +363,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.medline_code</td>
       <td></td>
       <td>código Medline</td>
    </tr>
@@ -359,7 +372,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.medline_short_title</td>
       <td></td>
       <td>título curto Medline</td>
    </tr>
@@ -368,7 +381,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.classification</td>
       <td></td>
       <td>classificação</td>
    </tr>
@@ -377,7 +390,7 @@
       <td>X</td>
       <td></td>
       <td>code</td>
-      <td></td>
+      <td>title.subject_descriptors</td>
       <td></td>
       <td>assunto/descritor</td>
    </tr>
@@ -386,7 +399,7 @@
       <td>X</td>
       <td></td>
       <td>code</td>
-      <td></td>
+      <td>title.study_area</td>
       <td></td>
       <td>área do conhecimento</td>
    </tr>
@@ -404,7 +417,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.publisher</td>
       <td></td>
       <td>publicador</td>
    </tr>
@@ -413,7 +426,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>publisher.city</td>
       <td></td>
       <td>cidade de publicação</td>
    </tr>
@@ -503,7 +516,10 @@
       <td>X</td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.mission_en<br/>
+          title.mission_es<br/>
+          title.mission_pt
+      </td>
       <td></td>
       <td>missão</td>
    </tr>
@@ -512,7 +528,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.acronym</td>
       <td>ABCD</td>
       <td>siglum</td>
    </tr>
@@ -530,7 +546,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.created</td>
       <td></td>
       <td>data de criação do registro</td>
    </tr>
@@ -539,7 +555,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.updated</td>
       <td></td>
       <td>data da última atualização</td>
    </tr>
@@ -566,7 +582,7 @@
       <td></td>
       <td></td>
       <td>title</td>
-      <td></td>
+      <td>title.creator</td>
       <td></td>
       <td>usuário que criou o registro</td>
    </tr>
