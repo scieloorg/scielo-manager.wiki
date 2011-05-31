@@ -6,12 +6,14 @@
    <tr>
       <th>cisis</th>
       <th>repeatable</th>
+      <th>mandatory</th>
       <th>field name (Relational Database)</th>
-      <th>sintaxe</th>
+      <th>data sample</th>
       <th>description</th>
    </tr>
    <tr>
       <td>5</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -20,12 +22,14 @@
    <tr>
       <td>6</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>10</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -34,12 +38,14 @@
    <tr>
       <td>20</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>35</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -48,12 +54,14 @@
    <tr>
       <td>37</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>50</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -62,12 +70,14 @@
    <tr>
       <td>51</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>62</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -76,12 +86,14 @@
    <tr>
       <td>63</td>
       <td>yes</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>64</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -90,12 +102,14 @@
    <tr>
       <td>66</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>67</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -104,12 +118,14 @@
    <tr>
       <td>68</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>85</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -118,12 +134,14 @@
    <tr>
       <td>100</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>117</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -132,12 +150,14 @@
    <tr>
       <td>140</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>150</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -146,12 +166,14 @@
    <tr>
       <td>151</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>230</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -160,12 +182,14 @@
    <tr>
       <td>240</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>301</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -174,12 +198,14 @@
    <tr>
       <td>302</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>303</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -188,12 +214,14 @@
    <tr>
       <td>310</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>320</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -202,13 +230,15 @@
    <tr>
       <td>330</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>340</td>
-      <td></td>
+      <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
@@ -216,6 +246,7 @@
    <tr>
       <td>350</td>
       <td>yes</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
@@ -223,12 +254,14 @@
    <tr>
       <td>360</td>
       <td>yes</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>380</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -237,6 +270,7 @@
    <tr>
       <td>400</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
@@ -244,6 +278,7 @@
    <tr>
       <td>440</td>
       <td>yes</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
@@ -251,12 +286,14 @@
    <tr>
       <td>441</td>
       <td>yes</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>450</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -265,12 +302,14 @@
    <tr>
       <td>480</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>490</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -279,12 +318,14 @@
    <tr>
       <td>540</td>
       <td>yes</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>541</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -293,12 +334,14 @@
    <tr>
       <td>690</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>691</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -307,12 +350,14 @@
    <tr>
       <td>901</td>
       <td>yes</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>930</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -321,12 +366,14 @@
    <tr>
       <td>935</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>940</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -335,12 +382,14 @@
    <tr>
       <td>941</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>942</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
@@ -349,6 +398,7 @@
    <tr>
       <td>943</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
@@ -356,12 +406,14 @@
    <tr>
       <td>950</td>
       <td>no</td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>951</td>
+      <td>no</td>
       <td>no</td>
       <td></td>
       <td></td>
