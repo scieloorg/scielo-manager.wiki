@@ -8,6 +8,6 @@ This development must be compatible with googleApps.
 
 ## Documentation
 
-* [[howtoinstall_en|How to Install]]
+* [[How to Install|howtoinstall_en]]
 * [[Specifications_en|Specifications]]
 *
