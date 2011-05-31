@@ -3,7 +3,7 @@
 ## Data structure
 
 <table>
-   <tr>
+   <th>
       <th>cisis</th>
       <th>repeatable</th>
       <th>mandatory</th>
@@ -11,7 +11,7 @@
       <th>field name (Relational Database)</th>
       <th>data sample</th>
       <th>description</th>
-   </tr>
+   </th>
    <tr>
       <td>5</td>
       <td>no</td>
