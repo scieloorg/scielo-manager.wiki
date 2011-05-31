@@ -2,43 +2,12 @@
 
 ## About
 
-## Install
+This tool intends to replace the PC-Programs tools developed for desktops with a new tool for the Web Environment, enabling the title, issue and code management through an website capable to manage all SciELO Collections.
 
-### Linux SO
+This development must be compatible with googleApps.
 
-* Download and Install SetupTools
+## Documentation
 
- http://pypi.python.org/pypi/setuptools
-
-* Install virtual-env
-
-```
-#> easy_install virtual-env
-```
-
-* Creating a Virtual Environment
-
-```
-#> mkdir -p /var/www/scielomanager
-#> cd /var/www/scielomanager
-#> virtual-env --no-site-packages scielomanager-env
-```
-
-* Activating Virtual Environment
-
-```
-#> source scielomanager-env/bin/activate
-(scielomanager-env) #>
-```
-
-* Installing Django in the Virtual Environment
-
-```
-(scielomanager-env) #> easy-install django
-```
-
-* Installing MySQL Library in the Virtual Environment
-
-```
-(scielomanager-env) #> easy-install mysql-python
-```
+* [[howtoinstall_en]]
+* [[Specifications_en]]
+*
