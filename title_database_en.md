@@ -7,6 +7,7 @@
       <th>cisis</th>
       <th>repeatable</th>
       <th>mandatory</th>
+      <th>database (proc)</th>
       <th>field name (Relational Database)</th>
       <th>data sample</th>
       <th>description</th>
@@ -15,6 +16,7 @@
       <td>5</td>
       <td>no</td>
       <td>yes</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>tipo de literatura</td>
@@ -23,6 +25,7 @@
       <td>6</td>
       <td>no</td>
       <td>yes</td>
+      <td>code</td>
       <td></td>
       <td>c</td>
       <td>nível de tratamento</td>
@@ -31,6 +34,7 @@
       <td>10</td>
       <td>no</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td>br1.1</td>
       <td>código de centro</td>
@@ -39,6 +43,7 @@
       <td>20</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>código nacional</td>
@@ -47,6 +52,7 @@
       <td>30</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>número de identificação de registro</td>
@@ -55,6 +61,7 @@
       <td>35</td>
       <td>no</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>tipo de ISSN</td>
@@ -63,6 +70,7 @@
       <td>37</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>identificador SECS</td>
@@ -71,6 +79,7 @@
       <td>50</td>
       <td>no</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>status da publicação</td>
@@ -79,14 +88,16 @@
       <td>51</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
-      <td></td>
-      <td></td>
+      <td>^a20100500^bC</td>
+      <td>???</td>
    </tr>
    <tr>
       <td>62</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>copyright</td>
@@ -95,6 +106,7 @@
       <td>63</td>
       <td>yes</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>endereço do editor</td>
@@ -103,6 +115,7 @@
       <td>64</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>e-mail do editor</td>
@@ -111,6 +124,7 @@
       <td>66</td>
       <td>no</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>opção de ftp</td>
@@ -119,6 +133,7 @@
       <td>67</td>
       <td>no</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>tipo de assinatura</td>
@@ -127,6 +142,7 @@
       <td>68</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>identificador da publicação - acrônimo</td>
@@ -135,6 +151,7 @@
       <td>69</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>endereço de site externo</td>
@@ -143,6 +160,7 @@
       <td>85</td>
       <td>no</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>descritor normalizado</td>
@@ -151,6 +169,7 @@
       <td>100</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>título da publicação</td>
@@ -159,6 +178,7 @@
       <td>110</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>subtítulo da publicação</td>
@@ -167,6 +187,7 @@
       <td>117</td>
       <td>no</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>norma utilizada</td>
@@ -175,6 +196,7 @@
       <td>130</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>título de seção</td>
@@ -183,6 +205,7 @@
       <td>140</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>financiador do título (sponsor)</td>
@@ -191,6 +214,7 @@
       <td>150</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>título curto</td>
@@ -199,6 +223,7 @@
       <td>151</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>título curto (LILACS)</td>
@@ -207,6 +232,7 @@
       <td>230</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>título paralelo/alternativo</td>
@@ -215,6 +241,7 @@
       <td>240</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>outros títulos</td>
@@ -223,6 +250,7 @@
       <td>301</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>data de início</td>
@@ -231,6 +259,7 @@
       <td>302</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>volume inicial</td>
@@ -239,6 +268,7 @@
       <td>303</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>fascículo inicial</td>
@@ -247,6 +277,7 @@
       <td>310</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>páis do publicador</td>
@@ -255,6 +286,7 @@
       <td>320</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>UF do publicador</td>
@@ -263,6 +295,7 @@
       <td>330</td>
       <td>no</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>nível de publicação</td>
@@ -271,6 +304,7 @@
       <td>340</td>
       <td>no</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>alfabeto do título</td>
@@ -279,6 +313,7 @@
       <td>350</td>
       <td>yes</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>idioma do texto</td>
@@ -287,6 +322,7 @@
       <td>360</td>
       <td>yes</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>idioma do resumo</td>
@@ -295,6 +331,7 @@
       <td>380</td>
       <td>no</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>frequência</td>
@@ -303,14 +340,43 @@
       <td>400</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>ISSN</td>
    </tr>
    <tr>
+      <td>420</td>
+      <td>no</td>
+      <td>no</td>
+      <td>title</td>
+      <td></td>
+      <td></td>
+      <td>código Medline</td>
+   </tr>
+   <tr>
+      <td>421</td>
+      <td>no</td>
+      <td>no</td>
+      <td>title</td>
+      <td></td>
+      <td></td>
+      <td>título curto Medline</td>
+   </tr>
+   <tr>
+      <td>430</td>
+      <td>no</td>
+      <td>no</td>
+      <td>title</td>
+      <td></td>
+      <td></td>
+      <td>classificação</td>
+   </tr>
+   <tr>
       <td>440</td>
       <td>yes</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>assunto/descritor</td>
@@ -319,14 +385,16 @@
       <td>441</td>
       <td>yes</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>área do conhecimento</td>
    </tr>
    <tr>
       <td>450</td>
+      <td>yes</td>
       <td>no</td>
-      <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>cobertura da indexação</td>
@@ -335,6 +403,7 @@
       <td>480</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>publicador</td>
@@ -343,6 +412,7 @@
       <td>490</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>cidade de publicação</td>
@@ -351,6 +421,7 @@
       <td>540</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>creative commons url</td>
@@ -359,6 +430,7 @@
       <td>541</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td>BY-NC</td>
       <td>creative commons code</td>
@@ -367,6 +439,7 @@
       <td>550</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>indicador de suplemento</td>
@@ -375,6 +448,7 @@
       <td>560</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>suplemento de</td>
@@ -383,6 +457,7 @@
       <td>610</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>título anterior</td>
@@ -391,6 +466,7 @@
       <td>690</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td>www.scielo.br</td>
       <td>url coleção SciELO</td>
@@ -399,6 +475,7 @@
       <td>691</td>
       <td>no</td>
       <td>no</td>
+      <td>code</td>
       <td></td>
       <td></td>
       <td>rede SciELO máscara de bits</td>
@@ -407,6 +484,7 @@
       <td>710</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>título novo</td>
@@ -415,6 +493,7 @@
       <td>900</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>notas</td>
@@ -423,6 +502,7 @@
       <td>901</td>
       <td>yes</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>missão</td>
@@ -431,6 +511,7 @@
       <td>930</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td>ABCD</td>
       <td>siglum</td>
@@ -439,14 +520,16 @@
       <td>935</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
-      <td>ISSN</td>
+      <td>ISSN ???</td>
    </tr>
    <tr>
       <td>940</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>data de criação do registro</td>
@@ -455,6 +538,7 @@
       <td>941</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>data da última atualização</td>
@@ -463,6 +547,7 @@
       <td>942</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>??</td>
@@ -471,6 +556,7 @@
       <td>943</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>??</td>
@@ -479,6 +565,7 @@
       <td>950</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>usuário que criou o registro</td>
@@ -487,6 +574,7 @@
       <td>951</td>
       <td>no</td>
       <td>no</td>
+      <td>title</td>
       <td></td>
       <td></td>
       <td>usuário que atualizou o registro</td>
