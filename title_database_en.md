@@ -17,7 +17,7 @@
       <td></td>
       <td>X</td>
       <td>code</td>
-      <td></td>
+      <td>title.literature_type</td>
       <td></td>
       <td>tipo de literatura</td>
    </tr>
@@ -26,7 +26,7 @@
       <td></td>
       <td>X</td>
       <td>code</td>
-      <td></td>
+      <td>title.treatment_level</td>
       <td>c</td>
       <td>nível de tratamento</td>
    </tr>
@@ -62,7 +62,7 @@
       <td></td>
       <td></td>
       <td>code</td>
-      <td></td>
+      <td>title.print_issn <br/>eletronic_issn</td>
       <td></td>
       <td>tipo de ISSN</td>
    </tr>
