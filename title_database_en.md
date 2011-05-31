@@ -12,63 +12,63 @@
    </tr>
    <tr>
       <td>5</td>
-      <td></td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>6</td>
-      <td></td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>10</td>
-      <td></td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>20</td>
-      <td></td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>35</td>
-      <td></td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>37</td>
-      <td></td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>50</td>
-      <td></td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>51</td>
-      <td></td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
    </tr>
    <tr>
       <td>62</td>
-      <td></td>
+      <td>no</td>
       <td></td>
       <td></td>
       <td></td>
@@ -76,13 +76,6 @@
    <tr>
       <td>63</td>
       <td>yes</td>
-      <td></td>
-      <td></td>
-      <td></td>
-   </tr>
-   <tr>
-      <td>5</td>
-      <td></td>
       <td></td>
       <td></td>
       <td></td>
