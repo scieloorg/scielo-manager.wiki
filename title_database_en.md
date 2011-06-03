@@ -325,7 +325,7 @@
       <td>X</td>
       <td></td>
       <td>code</td>
-      <td>title.literature_type</td>
+      <td></td>
       <td></td>
       <td>idioma do texto</td>
    </tr>
