@@ -4,7 +4,7 @@
 
 This tool intends to replace the PC-Programs tools developed for desktops with a new tool for the Web Environment, enabling the title, issue and code management through an website capable to manage all SciELO Collections.
 
-This development must be compatible with googleApps.
+This development must be compatible with googleApps enabling a cloud computing system.
 
 ## Documentation
 
