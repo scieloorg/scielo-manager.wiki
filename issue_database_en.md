@@ -22,6 +22,7 @@
 |701||X|issue|issue.recordindex||Value must be 1|
 |706||X|issue|issue.recordname||Value must be i|
 ||||||||
+|OTHER DATA|||||||
 |42|||issue|issue.status||Status of publication (available or not)|
 |43^t|by lang|X|issue|issue.abrevtitle||Abbreviated title for bibliographic strip|
 |43^v|by lang||issue|issue.volume||Volume for bibliographic strip|
