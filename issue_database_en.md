@@ -1,0 +1,32 @@
+|cisis|repeatable|mandatory|database (proc)|field name (Relational Database)|data sample|description|
+|:---------|:----------|:----------|:----------|:----------|:----------|:----------|
+|31|||issue|issue.volume||Volume|
+|32|||issue|issue.issueno||Issue|
+|33|||issue|issue.title||Issue Title|
+|36||X|issue|issue.seqnum||Sequential number|
+|41|||issue|issue.partid||Complement|
+|42|||issue|issue.status||Status of publication (available or not)|
+|43^t|by lang|X|issue|issue.abrevtitle||Abbreviated title for bibliographic strip|
+|43^v|by lang||issue|issue.volume||Volume for bibliographic strip|
+|43^n|by lang||issue|issue.number||Number for bibliographic strip|
+|43^w|by lang||issue|issue.volsuppl||Volume supplement for bibliographic strip|
+|43^s|by lang||issue|issue.numsuppl||Number supplement for bibliographic strip|
+|43^c|by lang|X|issue|issue.pubplace||City/Place for bibliographic strip|
+|43^m|by lang||issue|issue.pubmonth||Month for bibliographic strip|
+|43^y|by lang|X|issue|issue.pubyear||Year for bibliographic strip|
+|48|by lang|X|issue|issue.tocheader||Table of Contents|
+|49^c|X||issue|issue.seccode||Section Code|
+|49^l|X||issue|issue.seclang||Section language|
+|49^t|X||issue|issue.sectitle||Section Title|
+|540^t|||issue|issue.license_text||Text provided by Creative Commons site according to the license choice|
+|540^l|||issue|issue.license_lang||language of the license text|
+|62|||issue|issue.publisher||Issue Publisher|
+|65||X|issue|issue.pubdateiso||Date ISO|
+|85||X|issue|issue.vocabulary||Controled Vocabulary|
+|117||X|issue|issue.standard||Standard|
+|122||X|issue|issue.doccount||Number of documents|
+|131|||issue|issue.volsuppl||Vol Suppl|
+|132|||issue|issue.numsuppl||Issue Suppl|
+|140|||issue|issue.sponsor||Sponsor|
+|200||X|issue|issue.mkpdone||Markup done|
+
