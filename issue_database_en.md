@@ -1,5 +1,13 @@
 |cisis|repeatable|mandatory|database (proc)|field name (Relational Database)|data sample|description|
 |:---------|:----------|:----------|:----------|:----------|:----------|:----------|
+|IDENTIFY TITLE|||||||
+|30|||title|title.abbrevtitle||Abbreviated title|
+|35|||title|title.issn||ISSN|
+|130|||title|title.title||Journal title|
+|230|||title|title.alternativetitles||Alternative or parallels titles|
+|930|||title|title.acronuppercase||upper case acronym |
+||||||||
+|IDENTIFY AN ISSUE|||||||
 |31|||issue|issue.volume||Volume|
 |32|||issue|issue.issueno||Issue|
 |33|||issue|issue.title||Issue Title|
@@ -7,6 +15,12 @@
 |132|||issue|issue.numsuppl||Issue Suppl|
 |41|||issue|issue.partid||Complement|
 |36||X|issue|issue.seqnum||Sequential number|
+||||||||
+|CONTROL INFO|||||||
+|91||X|issue|issue.updatedate||Updating date|
+|700||X|issue|issue.recordnumber||Value must be 0|
+|701||X|issue|issue.recordindex||Value must be 1|
+|706||X|issue|issue.recordname||Value must be i|
 ||||||||
 |42|||issue|issue.status||Status of publication (available or not)|
 |43^t|by lang|X|issue|issue.abrevtitle||Abbreviated title for bibliographic strip|
@@ -30,4 +44,5 @@
 |122||X|issue|issue.doccount||Number of documents|
 |140|||issue|issue.sponsor||Sponsor|
 |200||X|issue|issue.mkpdone||Markup done|
+
 
