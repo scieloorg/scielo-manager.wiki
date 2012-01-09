@@ -13,4 +13,5 @@ This development must be compatible with googleApps enabling a cloud computing s
 
 ## Trac System
 
+* [[Backlog|http://trac.scielo.org/trac/scielo-manager/backlog/Product%20Backlog]]
 * [[New Ticket|http://trac.scielo.org/trac/scielo-manager/newticket?type=task]]
