@@ -30,7 +30,7 @@
 * Installing Django in the Virtual Environment
 
 ```
-(scielomanager-env) #> easy-install django
+(scielomanager-env) #> easy_install django
 ```
 
 * Installing Postgres Module in the Virtual Environment
