@@ -3,8 +3,11 @@
 |31|||issue|issue.volume||Volume|
 |32|||issue|issue.issueno||Issue|
 |33|||issue|issue.title||Issue Title|
-|36||X|issue|issue.seqnum||Sequential number|
+|131|||issue|issue.volsuppl||Vol Suppl|
+|132|||issue|issue.numsuppl||Issue Suppl|
 |41|||issue|issue.partid||Complement|
+|36||X|issue|issue.seqnum||Sequential number|
+||||||||
 |42|||issue|issue.status||Status of publication (available or not)|
 |43^t|by lang|X|issue|issue.abrevtitle||Abbreviated title for bibliographic strip|
 |43^v|by lang||issue|issue.volume||Volume for bibliographic strip|
@@ -25,8 +28,6 @@
 |85||X|issue|issue.vocabulary||Controled Vocabulary|
 |117||X|issue|issue.standard||Standard|
 |122||X|issue|issue.doccount||Number of documents|
-|131|||issue|issue.volsuppl||Vol Suppl|
-|132|||issue|issue.numsuppl||Issue Suppl|
 |140|||issue|issue.sponsor||Sponsor|
 |200||X|issue|issue.mkpdone||Markup done|
 
