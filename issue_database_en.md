@@ -1,5 +1,6 @@
-
 #Issue Database
+
+More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 
 |cisis|repeatable|mandatory|database (proc)|field name (Relational Database)|data sample|description|
 |:---------|:----------|:----------|:----------|:----------|:----------|:----------|
