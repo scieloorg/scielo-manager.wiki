@@ -37,3 +37,4 @@
 
 ```
 (scielomanager-env) #> easy_install psycopg2
+```
