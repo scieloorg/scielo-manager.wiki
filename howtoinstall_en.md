@@ -17,7 +17,7 @@
 ```
 #> mkdir -p /var/www/scielomanager
 #> cd /var/www/scielomanager
-#> virtual-env --no-site-packages scielomanager-env
+#> virtualenv --no-site-packages scielomanager-env
 ```
 
 * Activating Virtual Environment
