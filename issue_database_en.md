@@ -28,14 +28,14 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 ||||||||
 |OTHER DATA|||||||
 |42|||issue|issue.status||Status of publication (available or not)|
-|43^t|by lang|X|issue|issue.abrevtitle||Abbreviated title for bibliographic strip|
-|43^v|by lang||issue|issue.volume||Volume for bibliographic strip|
-|43^n|by lang||issue|issue.number||Number for bibliographic strip|
-|43^w|by lang||issue|issue.volsuppl||Volume supplement for bibliographic strip|
-|43^s|by lang||issue|issue.numsuppl||Number supplement for bibliographic strip|
-|43^c|by lang|X|issue|issue.pubplace||City/Place for bibliographic strip|
-|43^m|by lang||issue|issue.pubmonth||Month for bibliographic strip|
-|43^y|by lang|X|issue|issue.pubyear||Year for bibliographic strip|
+|X|43^t|by lang|X|issue|issue.abrevtitle||Abbreviated title for bibliographic strip|
+|X|43^v|by lang||issue|issue.volume||Volume for bibliographic strip|
+|X|43^n|by lang||issue|issue.number||Number for bibliographic strip|
+|X|43^w|by lang||issue|issue.volsuppl||Volume supplement for bibliographic strip|
+|X|43^s|by lang||issue|issue.numsuppl||Number supplement for bibliographic strip|
+|X|43^c|by lang|X|issue|issue.pubplace||City/Place for bibliographic strip|
+|X|43^m|by lang||issue|issue.pubmonth||Month for bibliographic strip|
+|X|43^y|by lang|X|issue|issue.pubyear||Year for bibliographic strip|
 |48|by lang|X|issue|issue.tocheader||Table of Contents|
 |49^c|X||issue|issue.seccode||Section Code|
 |49^l|X||issue|issue.seclang||Section language|
@@ -46,8 +46,9 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 |X|64|||issue|issue.pubdate|timestamp|Issue Publisher|
 |X|65||X|issue|issue.pubdateiso|atributo computado|Date ISO|
 |85||X|issue|issue.vocabulary||Controled Vocabulary|
-|117||X|issue|issue.standard||Standard|
-|122||X|issue|issue.doccount||Number of documents|
+|X|97||issue|issue.capa|ñ implementar|capa do fascículo|
+|X|117||X|issue|issue.standard|choices.standard|Standard|
+|X|122||X|issue|issue.doccount|atributo computado|Total of documents|
 |140|||issue|issue.sponsor||Sponsor|
 |200||X|issue|issue.mkpdone||Markup done|
 
