@@ -25,7 +25,7 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 |X|91||X|issue|issue.update_date|timestamp|Updating date|
 ||700||X|issue|issue.recordnumber|não será implementado|Value must be 0|
 ||701||X|issue|issue.recordindex|não será implementado|Value must be 1|
-|X|706||X|issue||Não de faz necessário|Value must be i|
+|X|706||X|issue||não será implementado|Value must be i|
 |||||||||
 |OTHER DATA||||||||
 |X|42|||issue|issue.is_available||Status of publication|
@@ -47,10 +47,10 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 |X|64|||issue|issue.publication_date|timestamp|Issue Publisher|
 |X|65||X|issue|issue.pubdateiso|atributo computado|Date ISO|
 |X|85||X|issue|issue.ctrl_vocabulary|choices.CTRL_VOCABULARY|Controlled Vocabulary|
-|X|97||issue|issue.capa|não implementar|capa do fascículo|
-|X|117||X|issue|issue.standard|choices.standard|Standard|
+|X|97|||issue|issue.capa|não implementar|capa do fascículo|
+|X|117||X|issue|issue.editorial_standard|choices.standard|Standard|
 |X|122||X|issue|issue.doccount|atributo computado|Total of documents|
-|X|140|||issue|removed|not in use|Sponsor|
+|X|140|||issue|removed|não será implementado|Sponsor|
 |X|200||X|issue|definir melhor o uso||Markup done|
 
 
