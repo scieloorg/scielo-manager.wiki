@@ -4,7 +4,7 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 
 |revisado|cisis|repeatable|mandatory|database (proc)|field name (Relational Database)|data sample|description|
 |:---------|:---------|:----------|:----------|:----------|:----------|:----------|:----------|
-|IDENTIFY TITLE||||||||
+|IDENTIFY TITLE|
 |X|30|||title|title.abbrevtitle|model title|Abbreviated title|
 |X|35|||title|title.issn|model title|ISSN|
 |X|130|||title|title.title|model title|Journal title|
