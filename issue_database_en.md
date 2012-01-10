@@ -13,13 +13,13 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 |X|935|||title|title.issn|model title|upper case acronym |
 |||||||||
 |IDENTIFY AN ISSUE||||||||
-||31|||issue|issue.volume||Volume|
-||32|||issue|issue.issueno||Issue|
+|X|31|||issue|issue.volume||Volume|
+|X|32|||issue|issue.number||Number|
 ||33|||issue|issue.title||Issue Title|
-|X|131|||issue|issue.labelsuppl||Vol Suppl|
-|X|132|||issue|issue.labelsuppl||Issue Suppl|
-||41|||issue|issue.partid||Complement|
-|X|36||X|issue|issue.seqnum|atributo computado (ano+incremental)|Sequential number|
+|X|131|||issue|issue.supl_label||Vol Suppl|
+|X|132|||issue|issue.supl_label||Issue Suppl|
+|X|41|||issue|issue.is_press_release| boolean | É fascículo de press release|
+|X|36||X|issue||não será implementado, usar data de publicação para display|Sequential number|
 |||||||||
 |CONTROL INFO||||||||
 |X|91||X|issue|issue.updatedate|timestamp|Updating date|
