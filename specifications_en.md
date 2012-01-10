@@ -5,6 +5,10 @@
 * [[Title Database|title_database_en]]
 
 ## Issue Manager
+* [[Issue Database|issue_database_en]]
+
+## Section Manager
+* [[Section Database|section_database_en]]
 
 ## Code Manager
 
