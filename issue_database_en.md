@@ -4,30 +4,31 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 
 |revisado|cisis|repeatable|mandatory|database (proc)|field name (Relational Database)|data sample|description|
 |:---------|:---------|:----------|:----------|:----------|:----------|:----------|:----------|
-|IDENTIFY TITLE|||||||
-|X|30|||title|title.abbrevtitle||Abbreviated title|
-|X|35|||title|title.issn||ISSN|
-|X|130|||title|title.title||Journal title|
-|X|230|||title|title.alternativetitles||Alternative or parallels titles|
-|X|930|||title|title.acronuppercase||upper case acronym |
-||||||||
-|IDENTIFY AN ISSUE|||||||
+|IDENTIFY TITLE||||||||
+|X|30|||title|title.abbrevtitle|model title|Abbreviated title|
+|X|35|||title|title.issn|model title|ISSN|
+|X|130|||title|title.title|model title|Journal title|
+|X|230|||title|title.alternativetitles|model title|Alternative or parallels titles|
+|X|930|||title|title.acronuppercase|model title|upper case acronym |
+|X|935|||title|title.issn|model title|upper case acronym |
+|||||||||
+|IDENTIFY AN ISSUE||||||||
 |31|||issue|issue.volume||Volume|
 |32|||issue|issue.issueno||Issue|
 |33|||issue|issue.title||Issue Title|
-|131|||issue|issue.volsuppl||Vol Suppl|
-|132|||issue|issue.numsuppl||Issue Suppl|
+|X|131|||issue|issue.labelsuppl||Vol Suppl|
+|X|132|||issue|issue.labelsuppl||Issue Suppl|
 |41|||issue|issue.partid||Complement|
 |X|36||X|issue|issue.seqnum|atributo computado (ano+incremental)|Sequential number|
-||||||||
-|CONTROL INFO|||||||
+|||||||||
+|CONTROL INFO||||||||
 |X|91||X|issue|issue.updatedate|timestamp|Updating date|
-|700||X|issue|issue.recordnumber||Value must be 0|
-|701||X|issue|issue.recordindex||Value must be 1|
-|706||X|issue|issue.recordname||Value must be i|
-||||||||
-|OTHER DATA|||||||
-|42|||issue|issue.status||Status of publication (available or not)|
+||700||X|issue|issue.recordnumber||Value must be 0|
+||701||X|issue|issue.recordindex||Value must be 1|
+|X|706||X|issue||Não de faz necessário|Value must be i|
+|||||||||
+|OTHER DATA||||||||
+||42|||issue|issue.status||Status of publication (available or not)|
 |X|43^t|by lang|X|issue|issue.abrevtitle||Abbreviated title for bibliographic strip|
 |X|43^v|by lang||issue|issue.volume||Volume for bibliographic strip|
 |X|43^n|by lang||issue|issue.number||Number for bibliographic strip|
@@ -40,8 +41,8 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 |49^c|X||issue|issue.seccode||Section Code|
 |49^l|X||issue|issue.seclang||Section language|
 |49^t|X||issue|issue.sectitle||Section Title|
-|540^t|||issue|issue.license_text||Text provided by Creative Commons site according to the license choice|
-|540^l|||issue|issue.license_lang||language of the license text|
+|X|540^t|||issue|licence.code|model license|Text provided by Creative Commons site according to the license choice|
+|X|540^l|||issue|license.text|model license|language of the license text|
 |62|||issue|issue.publisher||Issue Publisher|
 |X|64|||issue|issue.pubdate|timestamp|Issue Publisher|
 |X|65||X|issue|issue.pubdateiso|atributo computado|Date ISO|
@@ -49,7 +50,7 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 |X|97||issue|issue.capa|ñ implementar|capa do fascículo|
 |X|117||X|issue|issue.standard|choices.standard|Standard|
 |X|122||X|issue|issue.doccount|atributo computado|Total of documents|
-|140|||issue|issue.sponsor||Sponsor|
-|200||X|issue|issue.mkpdone||Markup done|
+|X|140|||issue|removed|not in use|Sponsor|
+|X|200||X|issue|definir melhor o uso||Markup done|
 
 
