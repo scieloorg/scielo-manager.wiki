@@ -2,14 +2,14 @@
 
 More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 
-|cisis|repeatable|mandatory|database (proc)|field name (Relational Database)|data sample|description|
-|:---------|:----------|:----------|:----------|:----------|:----------|:----------|
+|revisado|cisis|repeatable|mandatory|database (proc)|field name (Relational Database)|data sample|description|
+|:---------|:---------|:----------|:----------|:----------|:----------|:----------|:----------|
 |IDENTIFY TITLE|||||||
-|30|||title|title.abbrevtitle||Abbreviated title|
-|35|||title|title.issn||ISSN|
-|130|||title|title.title||Journal title|
-|230|||title|title.alternativetitles||Alternative or parallels titles|
-|930|||title|title.acronuppercase||upper case acronym |
+|X|30|||title|title.abbrevtitle||Abbreviated title|
+|X|35|||title|title.issn||ISSN|
+|X|130|||title|title.title||Journal title|
+|X|230|||title|title.alternativetitles||Alternative or parallels titles|
+|X|930|||title|title.acronuppercase||upper case acronym |
 ||||||||
 |IDENTIFY AN ISSUE|||||||
 |31|||issue|issue.volume||Volume|
@@ -18,10 +18,10 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 |131|||issue|issue.volsuppl||Vol Suppl|
 |132|||issue|issue.numsuppl||Issue Suppl|
 |41|||issue|issue.partid||Complement|
-|36||X|issue|issue.seqnum||Sequential number|
+|X|36||X|issue|issue.seqnum|atributo computado (ano+incremental)|Sequential number|
 ||||||||
 |CONTROL INFO|||||||
-|91||X|issue|issue.updatedate||Updating date|
+|X|91||X|issue|issue.updatedate|timestamp|Updating date|
 |700||X|issue|issue.recordnumber||Value must be 0|
 |701||X|issue|issue.recordindex||Value must be 1|
 |706||X|issue|issue.recordname||Value must be i|
@@ -43,7 +43,8 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 |540^t|||issue|issue.license_text||Text provided by Creative Commons site according to the license choice|
 |540^l|||issue|issue.license_lang||language of the license text|
 |62|||issue|issue.publisher||Issue Publisher|
-|65||X|issue|issue.pubdateiso||Date ISO|
+|X|64|||issue|issue.pubdate|timestamp|Issue Publisher|
+|X|65||X|issue|issue.pubdateiso|atributo computado|Date ISO|
 |85||X|issue|issue.vocabulary||Controled Vocabulary|
 |117||X|issue|issue.standard||Standard|
 |122||X|issue|issue.doccount||Number of documents|
