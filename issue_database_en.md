@@ -43,14 +43,14 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 |X|49^t|X||issue|issue.title||Section Title|
 |X|540^t|||issue|useLicense.disclaimer|model useLicense|Text provided by Creative Commons site according to the license choice|
 |X|540^l|||issue|model useLicense|model useLicense|language of the license text|
-||62|||issue|issue.publisher|issue.publisher_fullname|Issue Publisher|
+|X|62|||issue|issue.publisher|issue.publisher_fullname|Issue Publisher|
 |X|64|||issue|issue.publication_date|timestamp|Issue Publisher|
 |X|65||X|issue|issue.pubdateiso|atributo computado|Date ISO|
 |X|85||X|issue|issue.ctrl_vocabulary|choices.CTRL_VOCABULARY|Controlled Vocabulary|
 |X|97|||issue|issue.capa|não implementar|capa do fascículo|
 |X|117||X|issue|issue.editorial_standard|choices.standard|Standard|
-|X|122||X|issue|issue.doccount|atributo computado|Total of documents|
+|X|122||X|issue|issue.total_document|atributo computado|Total of documents|
 |X|140|||issue|removed|não será implementado|Sponsor|
-|X|200||X|issue|definir melhor o uso||Markup done|
+|X|200||X|issue|issue.is_marked_up||Markup done|
 
 
