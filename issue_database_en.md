@@ -4,7 +4,7 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 
 |revisado|cisis|repeatable|mandatory|database (proc)|field name (Relational Database)|data sample|description|
 |:---------|:---------|:----------|:----------|:----------|:----------|:----------|:----------|
-|IDENTIFY TITLE|
+|IDENTIFY TITLE||||||||
 |X|30|||title|title.abbrevtitle|model title|Abbreviated title|
 |X|35|||title|title.issn|model title|ISSN|
 |X|130|||title|title.title|model title|Journal title|
@@ -13,12 +13,12 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 |X|935|||title|title.issn|model title|upper case acronym |
 |||||||||
 |IDENTIFY AN ISSUE||||||||
-|31|||issue|issue.volume||Volume|
-|32|||issue|issue.issueno||Issue|
-|33|||issue|issue.title||Issue Title|
+||31|||issue|issue.volume||Volume|
+||32|||issue|issue.issueno||Issue|
+||33|||issue|issue.title||Issue Title|
 |X|131|||issue|issue.labelsuppl||Vol Suppl|
 |X|132|||issue|issue.labelsuppl||Issue Suppl|
-|41|||issue|issue.partid||Complement|
+||41|||issue|issue.partid||Complement|
 |X|36||X|issue|issue.seqnum|atributo computado (ano+incremental)|Sequential number|
 |||||||||
 |CONTROL INFO||||||||
@@ -37,16 +37,16 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 |X|43^c|by lang|X|issue|issue.pubplace||City/Place for bibliographic strip|
 |X|43^m|by lang||issue|issue.pubmonth||Month for bibliographic strip|
 |X|43^y|by lang|X|issue|issue.pubyear||Year for bibliographic strip|
-|48|by lang|X|issue|issue.tocheader||Table of Contents|
-|49^c|X||issue|issue.seccode||Section Code|
-|49^l|X||issue|issue.seclang||Section language|
-|49^t|X||issue|issue.sectitle||Section Title|
-|X|540^t|||issue|licence.code|model license|Text provided by Creative Commons site according to the license choice|
+||48|by lang|X|issue|issue.tocheader||Table of Contents|
+||49^c|X||issue|issue.seccode||Section Code|
+||49^l|X||issue|issue.seclang||Section language|
+||49^t|X||issue|issue.sectitle||Section Title|
+||X|540^t|||issue|licence.code|model license|Text provided by Creative Commons site according to the license choice|
 |X|540^l|||issue|license.text|model license|language of the license text|
-|62|||issue|issue.publisher||Issue Publisher|
+||62|||issue|issue.publisher||Issue Publisher|
 |X|64|||issue|issue.pubdate|timestamp|Issue Publisher|
 |X|65||X|issue|issue.pubdateiso|atributo computado|Date ISO|
-|85||X|issue|issue.vocabulary||Controled Vocabulary|
+||85||X|issue|issue.vocabulary||Controled Vocabulary|
 |X|97||issue|issue.capa|ñ implementar|capa do fascículo|
 |X|117||X|issue|issue.standard|choices.standard|Standard|
 |X|122||X|issue|issue.doccount|atributo computado|Total of documents|
