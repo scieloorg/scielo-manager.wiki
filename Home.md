@@ -16,3 +16,12 @@ This development must be compatible with googleApps enabling a cloud computing s
 * [[Backlog|http://trac.scielo.org/trac/scielo-manager/backlog/Product%20Backlog]]
 * [[New User History|http://trac.scielo.org/trac/scielo-manager/newticket?type=story]]
 * [[New Task|http://trac.scielo.org/trac/scielo-manager/newticket?type=task]]
+
+## Instances
+
+* [Production](http://jmanager.scielo.org)*
+* [Homolog](http://homolog.jmanager.scielo.org)
+* [test](http://teste.jmanager.scielo.org)*
+
+***
+* Not deploy
