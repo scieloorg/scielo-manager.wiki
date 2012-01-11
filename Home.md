@@ -23,4 +23,4 @@ This development must be compatible with googleApps enabling a cloud computing s
 * [Homolog](http://homolog.jmanager.scielo.org)
 * [Production](http://jmanager.scielo.org)*
 
-_* Not deploy_
+_* No deploy_
