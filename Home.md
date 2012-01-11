@@ -19,8 +19,8 @@ This development must be compatible with googleApps enabling a cloud computing s
 
 ## Instances
 
-* [Production](http://jmanager.scielo.org)*
 * [Homolog](http://homolog.jmanager.scielo.org)
 * [test](http://teste.jmanager.scielo.org)*
+* [Production](http://jmanager.scielo.org)*
 
 _* Not deploy_
