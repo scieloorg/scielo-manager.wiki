@@ -20,7 +20,7 @@ This development must be compatible with googleApps enabling a cloud computing s
 ## Instances
 
 * [test](http://teste.jmanager.scielo.org)*
-* [Homolog](http://homolog.jmanager.scielo.org)
+* [Homolog](http://homolog.jmanager.scielo.org) (poseidon.scielo.org) 
 * [Production](http://jmanager.scielo.org)*
 
 _* No deploy_
