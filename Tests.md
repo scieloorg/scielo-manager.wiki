@@ -1,6 +1,19 @@
-**Tests Journal Manager**
+**Tests**
 
-Run tests:
+File of Journal Manager tests:
+
+```
+APPLICATION/journalmanager/tests.py
+```
+
+Load data for test:
+
+```
+APPLICATION/journalmanager/fixtures/test_data.json
+```
+
+Run Journal Manager tests:
+
 ```
 python manage.py test journalmanager
 ```
