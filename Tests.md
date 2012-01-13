@@ -1,5 +1,7 @@
 **Tests**
 
+Testing Django applications: https://docs.djangoproject.com/en/1.3/topics/testing/
+
 Code Files:
 
 [Tests](https://github.com/scieloorg/SciELO-Manager/blob/master/scielomanager/journalmanager/tests.py)
