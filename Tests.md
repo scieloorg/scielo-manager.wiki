@@ -2,6 +2,6 @@
 
 Run tests:
 
-{{{
+'''
 python manage.py test journalmanager
-}}}
+'''
