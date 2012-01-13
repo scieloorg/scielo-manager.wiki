@@ -6,7 +6,8 @@ File of Journal Manager tests:
 APPLICATION/journalmanager/tests.py
 ```
 
-Test file:
+Code:
+[Tests](https://github.com/scieloorg/SciELO-Manager/blob/master/scielomanager/journalmanager/tests.py)
 
 
 Load data for test:
