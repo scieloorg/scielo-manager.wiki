@@ -10,6 +10,7 @@ This development must be compatible with googleApps enabling a cloud computing s
 
 * [[How to Install|howtoinstall_en]]
 * [[Specifications|Specifications_en]]
+* [[Tests|Tests]]
 
 ## Trac System
 
