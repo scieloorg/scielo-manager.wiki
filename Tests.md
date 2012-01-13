@@ -7,9 +7,7 @@ APPLICATION/journalmanager/tests.py
 ```
 
 Test file:
-```
 
-```
 
 Load data for test:
 
