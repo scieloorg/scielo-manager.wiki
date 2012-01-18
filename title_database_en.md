@@ -288,6 +288,33 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_TITLE
       <td>fascículo inicial</td>
    </tr>
    <tr>
+      <td>304</td>
+      <td></td>
+      <td></td>
+      <td>title</td>
+      <td>title.final_year</td>
+      <td></td>
+      <td>data de final</td>
+   </tr>
+   <tr>
+      <td>305</td>
+      <td></td>
+      <td></td>
+      <td>title</td>
+      <td>title.final_vol</td>
+      <td></td>
+      <td>volume final</td>
+   </tr>
+   <tr>
+      <td>306</td>
+      <td></td>
+      <td></td>
+      <td>title</td>
+      <td>title.final_num</td>
+      <td></td>
+      <td>fascículo final</td>
+   </tr>
+   <tr>
       <td>310</td>
       <td></td>
       <td></td>
