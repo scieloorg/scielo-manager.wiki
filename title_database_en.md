@@ -69,7 +69,7 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_TITLE
           title.eletronic_issn
       </td>
       <td></td>
-      <td>tipo de ISSN: [PRINT|ONLIN]</td>
+      <td>tipo de ISSN: ["PRINT"|"ONLIN"]</td>
    </tr>
    <tr>
       <td>37</td>
