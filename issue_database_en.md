@@ -41,8 +41,8 @@ More: http://trac.scielo.org/trac/Web/wiki/SciELO_PCPrograms_Title_Manager_ISSUE
 |X|49^c|X||issue|section.code||Section Code|
 ||49^l|X||issue|section.seclang||Section language|
 |X|49^t|X||issue|issue.title||Section Title|
-|X|540^t|||issue|useLicense.disclaimer|model useLicense|Text provided by Creative Commons site according to the license choice|
-|X|540^l|||issue|model useLicense|model useLicense|language of the license text|
+|X|540^t|||title|useLicense.disclaimer|model useLicense|Text provided by Creative Commons site according to the license choice|
+|X|540^l|||title|model useLicense|model useLicense|language of the license text|
 |X|62|||issue|issue.publisher|issue.publisher_fullname|Issue Publisher|
 |X|64|||issue|issue.publication_date|timestamp|Issue Publisher|
 |X|65||X|issue|issue.pubdateiso|atributo computado|Date ISO|
