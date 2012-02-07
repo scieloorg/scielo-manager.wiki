@@ -9,7 +9,7 @@
 * Install virtual-env
 
 ```
-#> easy_install virtual-env
+#> easy_install virtualenv
 ```
 
 * Creating a Virtual Environment
