@@ -23,8 +23,7 @@
 * Activating Virtual Environment
 
 ```
-#> source scielomanager-env/bin/activate
-(scielomanager-env) #>
+scielomanager-env)#> source scielomanager-env/bin/activate
 ```
 
 * Installing Django in the Virtual Environment
