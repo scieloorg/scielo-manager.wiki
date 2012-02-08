@@ -35,7 +35,7 @@ scielomanager-env)#> source scielomanager-env/bin/activate
 * Installing Postgres Module in the Virtual Environment
 
 ```
-(scielomanager-env) #> easy_install psycopg2
+(scielomanager-env) #> easy_install psycopg2==2.4.1
 ```
 
 * Installing South Module in the Virtual Environment
