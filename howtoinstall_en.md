@@ -37,3 +37,9 @@ scielomanager-env)#> source scielomanager-env/bin/activate
 ```
 (scielomanager-env) #> easy_install psycopg2
 ```
+
+* Installing South Module in the Virtual Environment
+
+```
+(scielomanager-env) #> easy_install South==0.7.3
+```
