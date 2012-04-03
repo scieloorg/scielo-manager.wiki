@@ -11,30 +11,23 @@ Apresentar versão beta do SciELO Manager para a equipe de produção com o obje
 Participantes
 -------------
 
-	**Equipe de TI**
+  **Equipe de TI**
 
-	Ednilson Gesseff
-	Fabio Batalha
-	Gustavo Fonseca
-	Jamil Atta
-	Roberta Takenaka
+  Ednilson Gesseff, Fabio Batalha, Gustavo Fonseca, Jamil Atta, Roberta Takenaka
 
-	**Equipe de Produção**
+  **Equipe de Produção**
 
-	Eliana Salgado
-	Erinalva Batista
-	Viviane Araujo
-	Solange Santos
+  Eliana Salgado, Erinalva Batista, Viviane Araujo, Solange Santos
 
 Tópicos Discutidos
 ------------------
 
-	* Apresentada possibilidade de vincular periódicos as coleções.
+  * Apresentada possibilidade de vincular periódicos as coleções.
 
-**Questionamentos realizados pela equipe de produção**
+  **Questionamentos realizados pela equipe de produção**
 
-	* Questionada a necessidades dos campos: 
-	* Questionada a necessidade do Marckup Center
+  * Questionada a necessidades dos campos: 
+  * Questionada a necessidade do Marckup Center
 
 
 Atividades
