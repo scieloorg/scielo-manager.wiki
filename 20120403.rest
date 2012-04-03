@@ -28,5 +28,7 @@ Tópicos Discutidos
 
 * Questionada a necessidades dos campos: 
 * Questionada a necessidade do Marckup Center
+* Abas de Enable/Disable deveriam ser ajustadas para listas status dos periódicos ex: Current, Discontinued
 
 Atividades
+----------
