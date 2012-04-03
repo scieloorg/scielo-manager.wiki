@@ -6,11 +6,12 @@ This tool intends to replace the PC-Programs tools developed for desktops with a
 
 This development must be compatible with googleApps enabling a cloud computing system.
 
-## Documentation
+## Project Documentation
 
 * [[How to Install|howtoinstall_en]]
 * [[Specifications|Specifications_en]]
 * [[Tests|Tests]]
+* [[Meetings|meetings]]
 
 ## Trac System
 
