@@ -26,9 +26,12 @@ Tópicos Discutidos
 
 **Questionamentos realizados pela equipe de produção**
 
-* Questionada a necessidades dos campos: 
+* Questionada a necessidades dos campos: indexing coverage, pubmed code, literature type, alphabet, national code, treatment level.
 * Questionada a necessidade do Marckup Center
 * Abas de Enable/Disable deveriam ser ajustadas para listas status dos periódicos ex: Current, Discontinued
 
 Atividades
 ----------
+
+* implementar sugestões de campos obrigatórios, ordem de apresentação nos campos do formulário e outros ajustes definidos em reunião realizada entre Ednilson e equipe de Produção.
+* Importar novamente dados para homolog.jmanager.scielo.org e liberar acesso para Eliana.
