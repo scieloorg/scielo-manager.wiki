@@ -1,3 +1,3 @@
 #SciELO Manager Meetings
 
- * [[20120403|20120403]]
+ * [[03 de abril de 2012|20120403]]
