@@ -30,9 +30,9 @@ Tópicos Discutidos
 * Questionada a necessidade do Marckup Center, o campo não é modificado pela equipe de produção podendo ser considerado apenas na exportação dos metadados para o processo de marcação.
 * Abas de Enable/Disable deveriam ser ajustadas para listas status dos periódicos ex: Current, Discontinued
 * Discussão sobre forma de ordenação dos fascículos de um periódico.
-  * Será transparente ao usuário
-  * Ao exportar para markup e converter deve considerar esquema de ordenação atual, entretanto não precisa seguir mesmo modelo de negócio.
-  * Equipe de TI analisará esta implementação
+  ** Será transparente ao usuário
+  ** Ao exportar para markup e converter deve considerar esquema de ordenação atual, entretanto não precisa seguir mesmo modelo de negócio.
+  ** Equipe de TI analisará esta implementação
 * Levantada a necessidade de ter controle de alteração dos conteúdos por parte dos usuários. (log de mudanças)
 
 Atividades
