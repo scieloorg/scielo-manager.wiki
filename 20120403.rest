@@ -17,7 +17,7 @@ Ednilson Gesseff, Fabio Batalha, Gustavo Fonseca, Jamil Atta, Roberta Takenaka
 
 **Equipe de Produção**
 
-Eliana Salgado, Erinalva Batista, Viviane Araujo, Solange Santos
+Eliana Salgado, Erinalva Batista, Viviane Santos, Solange Santos
 
 Tópicos Discutidos
 ------------------
@@ -27,7 +27,7 @@ Tópicos Discutidos
 **Questionamentos realizados pela equipe de produção**
 
 * Questionada a necessidades dos campos: indexing coverage, pubmed code, literature type, alphabet, national code, treatment level.
-* Questionada a necessidade do Marckup Center, o campo não é modificado pela equipe de produção podendo ser considerado apenas na exportação dos metadados para o processo de marcação.
+* Questionada a necessidade do Markup Center, o campo não é modificado pela equipe de produção podendo ser considerado apenas na exportação dos metadados para o processo de marcação.
 * Abas de Enable/Disable deveriam ser ajustadas para listas status dos periódicos ex: Current, Discontinued
 * Discussão sobre forma de ordenação dos fascículos de um periódico.
 
