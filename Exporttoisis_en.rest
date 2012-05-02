@@ -16,23 +16,23 @@ Atualmente o SciELO possui um processamento (geraPadrao.bat) para inclusão de n
 
 As bases code, title e issue são únicadas para todo o processamento, significa que uma base de dados com todo o conteúdo de título, outra com todo conteúdo de code e outra com todo conteúdo de issues são geradas e gravadas em um diretório chamado serial gerando a seguinte estrutura de dados de entrada para o processamento.
 
-.. code-block:: text
+    .. code-block:: text
 
-    serial/
-    serial/title
-    serial/title/title.mst
-    serial/title/title.xrf
-    serial/code
-    serial/code/code.mst
-    serial/code/code.xrf
-    serial/issue
-    serial/issue/issue.mst
-    serial/issue/issue.xrf
+        serial/
+        serial/title
+        serial/title/title.mst
+        serial/title/title.xrf
+        serial/code
+        serial/code/code.mst
+        serial/code/code.xrf
+        serial/issue
+        serial/issue/issue.mst
+        serial/issue/issue.xrf
 
 Para criação da base de dados de artigos são criadas diversas pequenas bases que representam cada fascículo do periódico. Essas bases de dados são gravadas seguindo a seguinte estrutura de dados de entrada para o processamento.
 
-.. code-block:: text
+    .. code-block:: text
 
-    serial/
-    serial/bjmbr
-    serial/bjmbr/
+        serial/
+        serial/bjmbr
+        serial/bjmbr/
