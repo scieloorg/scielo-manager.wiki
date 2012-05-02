@@ -23,8 +23,8 @@ As bases code, title e issue são únicadas para todo o processamento, significa
         serial/title/title.mst
         serial/title/title.xrf
         serial/code
-        serial/code/code.mst
-        serial/code/code.xrf
+        serial/code/newcode.mst
+        serial/code/newcode.xrf
         serial/issue
         serial/issue/issue.mst
         serial/issue/issue.xrf
@@ -35,4 +35,21 @@ Para criação da base de dados de artigos são criadas diversas pequenas bases 
 
         serial/
         serial/bjmbr
-        serial/bjmbr/
+        serial/bjmbr/v40n5
+        serial/bjmbr/v40n5/v40n5.mst
+        serial/bjmbr/v40n5/v40n5.xrf
+        serial/bjmbr/v40n5/base
+        serial/bjmbr/v40n5/base/v40n5.mst
+        serial/bjmbr/v40n5/base/v40n5.xrf
+        serial/bjmbr/v41n1
+        serial/bjmbr/v41n1/v41n1.mst
+        serial/bjmbr/v41n1/v41n1.xrf
+        serial/bjmbr/v41n1/base
+        serial/bjmbr/v41n1/base/v41n1.mst
+        serial/bjmbr/v41n1/base/v41n1.xrf
+        serial/rpsp/v10n1
+        serial/rpsp/v10n1/v10n1.mst
+        serial/rpsp/v10n1/v10n1.xrf
+        serial/rpsp/v10n1/base
+        serial/rpsp/v10n1/base/v10n1.mst
+        serial/rpsp/v10n1/base/v10n1.xrf
