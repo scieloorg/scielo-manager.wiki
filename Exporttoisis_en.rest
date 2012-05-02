@@ -1,0 +1,21 @@
+====================================
+Exportação para bases ISIS do SciELO
+====================================
+
+--------
+Objetivo
+--------
+
+Essa documentação tem como objetivo documentar os requisitos necessários para criar uma rotina de exportação dos metadados inseridos no SciELO Manager para o formato de bases de dados atual do SciELO.
+
+----------
+Introdução
+----------
+
+Atualmente o SciELO possui um processamento (geraPadrao.bat) para inclusão de novas revistas, farcículos e artigos na coleção. Esse processamento recebe como entrada um conjunto de bases de dados, são elas: 
+
+* artigo
+* issue
+* code
+* title
+
